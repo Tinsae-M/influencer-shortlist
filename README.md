@@ -2,7 +2,7 @@
 
 A [Claude Code](https://claude.com/claude-code) skill that scores a list of creators against a brand brief and gives you a shortlist you can defend.
 
-![influencer-shortlist turns a creator list and a brief into verdicts with reasons](assets/preview.png)
+![influencer-shortlist turns a creator list and a brief into verdicts with reasons](assets/banner.png)
 
 Give it a brief and a list of creators, and it will:
 
