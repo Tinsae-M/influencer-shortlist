@@ -1,0 +1,9 @@
+handle,platform,followers,avg_likes,avg_comments,avg_views,posts_checked,sponsored_posts,top_country,top_country_pct,niche,recent_content
+@sample.sunlit.skin,Instagram,18400,920,64,15200,12,3,UAE,46,skincare,"Routine videos, ingredient breakdowns, one sunscreen comparison in November"
+@sample.desertdaily,Instagram,52000,1150,38,21000,12,7,UAE,38,lifestyle,"Brunches, hotel stays, beauty hauls; 7 of last 12 posts are paid"
+@sample.glowwithmira,TikTok,31000,2600,140,48000,12,2,UAE,41,skincare,"Skincare myths, dermatologist Q&As, one sponsored serum post"
+@sample.fitfuel.noor,Instagram,24000,880,52,,12,1,UAE,35,fitness,"Workout routines, meal prep; one post promoting a 3 day juice cleanse"
+@sample.lunarlooks,Instagram,96000,4100,22,30000,12,4,India,52,beauty,"Makeup looks, product reviews"
+@sample.cleanbeautylab,TikTok,12800,1900,170,26000,12,1,UAE,49,skincare,"Budget skincare, reading ingredient labels"
+@sample.styleandsand,Instagram,41000,780,30,9800,12,2,,,fashion,"Outfits, abaya styling, no skincare content"
+@sample.dermdiaries.ae,Instagram,9600,610,58,8200,12,0,UAE,57,skincare,"SPF routines, sun damage explainers; posted about a rival sunscreen 2 weeks ago"
