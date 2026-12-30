@@ -6,8 +6,8 @@ A [Claude Code](https://claude.com/claude-code) skill that scores a list of crea
 
 Give it a brief and a list of creators, and it will:
 
-1. **Do the maths with a script:** engagement, comments per 100 likes, views against followers and how much of their feed is ads, compared with the other creators on the same platform.
-2. **Check every creator against the brief:** no go rules first, then budget limits, content fit and audience country.
+1. **Do the maths with a script:** engagement, comments per 100 likes, views against followers and how much of their feed is ads, compared only with other creators on the same platform (3 or more), never across platforms.
+2. **Check every creator against the brief:** no go rules first, then size limits, content fit and audience share.
 3. **Give a verdict with a reason:** shortlist, maybe, not now or skip, and exactly what to check before you reach out.
 
 A big following isn't a fit. Every verdict points to the number or post behind it.
@@ -29,13 +29,20 @@ The [`examples`](examples) folder runs influencer-shortlist for a made up sunscr
 ## Requirements
 
 - [Claude Code](https://claude.com/claude-code)
-- Python 3, which comes with macOS and most Linux systems
+- A Claude account with access to Claude Code, which may need a paid plan. The skill itself is free under the MIT licence.
+- Python 3. Check it's there by running `python3 --version`; it comes with macOS and most Linux systems
 - A CSV of creators with public numbers from their recent posts or media kits
 
 ## Install
 
 ```bash
 git clone https://github.com/Tinsae-M/influencer-shortlist.git ~/.claude/skills/influencer-shortlist
+```
+
+Already installed? Get the latest version with:
+
+```bash
+cd ~/.claude/skills/influencer-shortlist && git pull
 ```
 
 Restart Claude Code and `/influencer-shortlist` is available as a slash command.
@@ -62,7 +69,7 @@ Views and audience country can be left empty if you don't have them; the skill w
 You can also run the maths on its own:
 
 ```bash
-python3 scripts/score.py creators.csv --market "UAE"
+python3 scripts/score.py "creators.csv" --market "UAE" --min-share 40
 ```
 
 ## Not using Claude Code?
@@ -73,7 +80,9 @@ Copy [`prompt.md`](prompt.md) into Claude, ChatGPT or any assistant, then paste 
 
 **No go rules first.** A creator who breaks one is skipped, however good the numbers look.
 
-**Compared with the list, not the internet.** Flags mean "different from the other creators here on the same platform", not an industry benchmark.
+**Compared with the list, not the internet.** Flags mean "different from the other creators here on the same platform", not an industry benchmark. With fewer than 3 creators on a platform, it says there isn't enough to compare.
+
+**Impossible numbers stop it.** Negative followers, more sponsored posts than posts checked, or an audience share over 100% stop the script before anything is scored.
 
 **A flag means check, not fake.** High engagement can be real. The skill tells you what to ask for, such as an audience insights screenshot.
 
